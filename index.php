@@ -8,6 +8,7 @@
 <body>
     <?php 
         echo "Hello World";
+        echo "esto es una prueba";
     ?>
 </body>
 </html>
